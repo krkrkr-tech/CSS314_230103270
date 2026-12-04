@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "task1_thread_and_process_match_serial_reference": true,
+    "task2_ipc_and_task3_shared_memory_match_serial": true,
+    "task4_scheduling_modes_match": true
+  },
+  "classification": "SMOKE ONLY - NOT SUBMISSION BENCHMARK EVIDENCE",
+  "created_utc": "2026-12-04T05:53:21Z",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "resource_telemetry": "Not recorded: standard Windows Python does not provide the resource module required by the assignment.",
+  "runs": [
+    {
+      "name": "task1_thread_p2",
+      "output_sha256": "ca8673c66935bab010c4ee62e36646c86b81601997fbfb038c2e10c5067496a4",
+      "process_time_ns": 0,
+      "wall_ns": 3149000
+    },
+    {
+      "name": "task1_process_p2",
+      "output_sha256": "ca8673c66935bab010c4ee62e36646c86b81601997fbfb038c2e10c5067496a4",
+      "process_time_ns": 31250000,
+      "wall_ns": 426869100
+    },
+    {
+      "name": "task2_serial_reference",
+      "output_sha256": "d714f103beab649a508a77d69033d2b478a5ecbe981762c96e493592f0d77fde",
+      "process_time_ns": 0,
+      "wall_ns": 515600
+    },
+    {
+      "name": "task2_pool_ipc_p2",
+      "output_sha256": "d714f103beab649a508a77d69033d2b478a5ecbe981762c96e493592f0d77fde",
+      "process_time_ns": 46875000,
+      "wall_ns": 518222100
+    },
+    {
+      "name": "task3_shared_memory_threaded_kernel_p2",
+      "output_sha256": "d714f103beab649a508a77d69033d2b478a5ecbe981762c96e493592f0d77fde",
+      "process_time_ns": 0,
+      "wall_ns": 2322700
+    },
+    {
+      "name": "task4_static_p2",
+      "output_sha256": "04a08e2ddf5aad8980770ed8ef3c372ff7560259beb31a21f9cd09d1b4830c64",
+      "process_time_ns": 15625000,
+      "wall_ns": 375887000
+    },
+    {
+      "name": "task4_medium_p2",
+      "output_sha256": "04a08e2ddf5aad8980770ed8ef3c372ff7560259beb31a21f9cd09d1b4830c64",
+      "process_time_ns": 46875000,
+      "wall_ns": 376528300
+    },
+    {
+      "name": "task4_fine_p2",
+      "output_sha256": "04a08e2ddf5aad8980770ed8ef3c372ff7560259beb31a21f9cd09d1b4830c64",
+      "process_time_ns": 31250000,
+      "wall_ns": 396957100
+    }
+  ],
+  "scope": "Small functional workloads, not calibrated worker-scaling trials. Task 3 checks SharedMemory with threads, not process workers. These results do not meet the 7,000-second requirement.",
+  "seed_sha256": "9ad5355cc2b4ebc5da39567868e24b66991b765e78465d1b068edf650071e9e1",
+  "total_recorded_smoke_wall_seconds": 2.1004509,
+  "workload": {
+    "task1_units": 64,
+    "task2_domain_size": 96,
+    "task2_steps": 6,
+    "task4_items": 32,
+    "workers": 2
+  }
+}

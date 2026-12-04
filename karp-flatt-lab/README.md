@@ -29,6 +29,11 @@ Smoke records are written under `logs/smoke/` and are rejected by the full
 verifier. Use matching arguments when comparing the IPC stencil against the
 SharedMemory stencil.
 
+`python smoke_benchmarks.py` runs short functional checks and writes
+`logs/smoke_outputs.json`. These are not calibrated worker-scaling trials:
+Task 3 uses threaded SharedMemory for its kernel parity check. The output is
+explicitly marked as smoke-only and is not assignment submission evidence.
+
 After all four complete logs are committed, capture the verification table:
 
 ```text
