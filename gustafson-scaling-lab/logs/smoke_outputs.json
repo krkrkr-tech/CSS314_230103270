@@ -1,0 +1,55 @@
+{
+  "checks": {
+    "all_outputs_have_sha256": true,
+    "task4_reference_matches_shared_memory": true
+  },
+  "classification": "KERNEL SMOKE ONLY - NOT SUBMISSION BENCHMARK EVIDENCE",
+  "created_utc": "2026-12-04T05:50:36Z",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "resource_telemetry": "Not recorded: standard Windows Python does not provide the resource module required by the assignment.",
+  "runs": [
+    {
+      "name": "task1_monte_carlo_smoke",
+      "output_sha256": "bf1288d73b182d10f1cc6f52697b11a2ecbb89ee3f1a4aed0ed16de18b04f0b7",
+      "process_time_ns": 250000000,
+      "wall_ns": 240648800
+    },
+    {
+      "name": "task2_memory_stream_smoke",
+      "output_sha256": "8974f0a8fc937b97f030b120be94226043a912ca8a8c31253e72f575dd23dea6",
+      "process_time_ns": 46875000,
+      "wall_ns": 54718600
+    },
+    {
+      "name": "task3_serial_aggregation_smoke",
+      "output_sha256": "26e18b143a05189150f2ba3c0319496df3f87444f4ff89d7d0331f3b6aa2394a",
+      "process_time_ns": 109375000,
+      "wall_ns": 98710100
+    },
+    {
+      "name": "task4_nbody_partitioned_reference_smoke",
+      "output_sha256": "00e7289887766ef7d5876e227a63fa1453e3e331e0ac30977e6f595dc62a067b",
+      "process_time_ns": 0,
+      "wall_ns": 5300
+    },
+    {
+      "name": "task4_nbody_shared_memory_threaded_kernel_smoke",
+      "output_sha256": "00e7289887766ef7d5876e227a63fa1453e3e331e0ac30977e6f595dc62a067b",
+      "process_time_ns": 15625000,
+      "wall_ns": 7874900
+    }
+  ],
+  "scope": "Small kernel checks, not calibrated worker-scaling trials. Task 4 compares the N-body kernel with a threaded SharedMemory barrier check; it does not measure process-level IPC.",
+  "seed_sha256": "b82fa86b154a44fc3b90302909c53441c109b584b610027b6ff096408ebd9ff2",
+  "total_recorded_smoke_wall_seconds": 0.4019577,
+  "workload": {
+    "task1_samples_per_worker": 5000,
+    "task2_elements_per_worker": 1024,
+    "task2_passes": 40,
+    "task3_candidates_per_worker": 16000,
+    "task4_particles": 32,
+    "task4_shared_workers": 2,
+    "task4_steps": 5
+  }
+}
